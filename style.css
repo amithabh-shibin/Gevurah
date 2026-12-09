@@ -158,3 +158,6 @@ main > section.home-service-green {background:#052d23 url('assets/home-service-g
 /* Keep footer tagline on one line at every viewport size. */
 .foot > div:first-child {min-width:0;container-type:inline-size;}
 .foot .footer-tagline {white-space:nowrap;font-size:clamp(8px,3.9cqi,16px);letter-spacing:-0.015em;line-height:1.5;}
+
+/* Logo-inspired gold serif footer tagline */
+.foot .footer-tagline { color:#e6c36a; font-family:"Cormorant Garamond", Georgia, "Times New Roman", serif; font-weight:600; font-size:clamp(9px,4.2cqi,19px); letter-spacing:0; line-height:1.5; white-space:nowrap; }
